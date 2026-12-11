@@ -1,0 +1,111 @@
+/* Body aplica estos estilos a toda la pagina  */
+body { 
+    background-color: whitesmoke; /* Color fe fondo 
+    font-family: Arial, sans-serif; /* Fuente */
+    color: #222222; /* Color del texto */
+}
+/* Color cambia el texto del titulo principal 
+margin-top agrega espacio superior */
+ha1 {
+    color: navy; 
+    margin-top: 24px;
+}
+/* El punto indica que seleccionamos una clase
+.box aplica estilos al div con la clase box */
+.box {
+    background-color: aliceblue; /* Color de fondo */
+    border: 2px solid navy; /* Borde */
+    paddign: 1616px; /* Espacio interno */
+margin-bottom: 24px; /* Espacio inferior */
+}
+/* Esta clase resalta las palabras que estan dentro del span */
+.destacado {
+    color: darkred; /* Color del texto */
+    font-weight: bold; /* Negrita */
+}
+/* Deja espacio despues de cada seccion */
+section {
+    margin-bottom: 32px; /* Espaciado inferior */
+}
+
+/* Display: Block coloca cada imagen en su propia linea
+max-width limita el tamaño de la imagen 
+height: auto mantiene la proporcion de la imagen */
+img {
+    display: block; 
+    max-width: 100%;
+    height: auto;
+    margin: 12 px;
+}
+/* border-collapse une los bordes de las celdas. */
+table {
+    border-collapse: collapse;
+    background-color: white; /* Color de fondo */
+}
+
+/* La coma aplica los mismos estilos a th y td */
+th, td {
+    border: 1px solid #666666;
+    padding: 8px; /* Espaciado interno */
+}
+
+/* Aplica un fondo solo a los encabezados */
+th {
+    background-color: aliceblue;
+}
+
+/* ======= DISEÑO RESPONSIVO ======== */
+/* Media query para pantallas de 600px o menos */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5rem; /* Tamaño de fuente mas pequeño */   
+    h1 {
+        font-size: 1.5rem; /* Tamaño de fuente mas pequeño */
+    
+}
+/* Pantallas medianas, como tabletas y computadoras*/
+@media (min-width: 768px) {
+    h1 {
+        font-size: 2rem; /* Tamaño de fuente mas grande */
+    }
+}
+
+/* =========== REDES SOCIALES =========== */
+
+/* Chicos, seleccionamos todos los enlaces que se
+encuentran dentro de la clase redes-sociales */
+
+.redes-sociales a {
+    color: white; /* Color inicial de los iconos */
+    font-size: 28px; /* Tamaño de los iconos */
+    text-decoration: none; /* Elimina el subrayado */
+    transition: 0.3s; /* Hace que el cambio sea suave */
+}
+
+/* Hover permite cambiar la apariencia de un elemento
+cuando pasamos el cursor sobre él */
+
+/* Instagram */
+.instagram:hover {
+    color: #E1306C;
+}
+
+/* TikTok */
+.tiktok:hover {
+    color: #25F4EE;
+}
+
+/* Facebook */
+.facebook:hover {
+    color: #1877F2;
+}
+
+/* YouTube */
+.youtube:hover {
+    color: #FF0000;
+}
+
+/* WhatsApp */
+.whatsapp:hover {
+    color: #25D366;
+}
